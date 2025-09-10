@@ -2843,7 +2843,7 @@ __metadata:
   dependencies:
     "@carbon/pictograms-react": "npm:^11.66.0"
     "@hookform/resolvers": "npm:^3.1.1"
-    "@openmrs/esm-framework": "npm:next"
+    "@openmrs/esm-framework": "npm:^7.0.1-pre.3293"
     "@openmrs/esm-patient-common-lib": "npm:next"
     "@playwright/test": "npm:^1.30.0"
     "@swc/cli": "npm:^0.1.57"
@@ -2889,7 +2889,7 @@ __metadata:
     jest-cli: "npm:^29.7.0"
     jest-environment-jsdom: "npm:^29.7.0"
     lodash: "npm:^4.17.21"
-    openmrs: "npm:^7.0.1-pre.3259"
+    openmrs: "npm:^7.0.1-pre.3293"
     pinst: "npm:^3.0.0"
     prettier: "npm:^2.2.1"
     pretty-quick: "npm:^2.0.2"
@@ -3527,7 +3527,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@openmrs/esm-framework@npm:7.0.1-pre.3293, @openmrs/esm-framework@npm:next":
+"@openmrs/esm-framework@npm:7.0.1-pre.3293, @openmrs/esm-framework@npm:^7.0.1-pre.3293":
   version: 7.0.1-pre.3293
   resolution: "@openmrs/esm-framework@npm:7.0.1-pre.3293"
   dependencies:
@@ -16111,7 +16111,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"openmrs@npm:^7.0.1-pre.3259":
+"openmrs@npm:^7.0.1-pre.3293":
   version: 7.0.1-pre.3293
   resolution: "openmrs@npm:7.0.1-pre.3293"
   dependencies:

@@ -12,7 +12,10 @@ type ConsultationProps = {
 const MCHConsultation: React.FC = () => {
   const { t } = useTranslation();
   const { queues, isLoading, error } = useQueues();
-  const consultationQueues = queues.filter((queue) => queue.name.toLowerCase().includes('consultation'));
+  const consultationQueues = queues.filter(
+    (queue) =>
+      queue.name.toLowerCase().includes('consultation') && queue.location.display.toLowerCase().includes('mch'),
+  );
 
   if (isLoading) {
     return <InlineLoading description={t('loadingQueues', 'Loading queues...')} />;

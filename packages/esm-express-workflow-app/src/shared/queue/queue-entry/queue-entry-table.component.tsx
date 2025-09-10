@@ -16,16 +16,17 @@ import { age, ConfigurableLink, formatDatetime, parseDate, usePagination } from 
 import styles from './queue-entry-table.scss';
 import { usePaginationInfo } from '@openmrs/esm-patient-common-lib';
 import { spaBasePath } from '../../../constants';
-import { Queue } from '../../../types/index';
+import { Queue, QueueEntryFilters } from '../../../types/index';
 
 type QueueEntryTableProps = {
   navigatePath?: string;
   queue: Queue | null;
+  filters?: Omit<QueueEntryFilters, 'location'>;
 };
 
-const QueueEntryTable: React.FC<QueueEntryTableProps> = ({ navigatePath = 'triage', queue }) => {
+const QueueEntryTable: React.FC<QueueEntryTableProps> = ({ navigatePath = 'triage', queue, filters }) => {
   const { t } = useTranslation();
-  const { queueEntries, isLoading, error } = useQueueEntries({ location: [queue?.location.uuid] });
+  const { queueEntries, isLoading, error } = useQueueEntries({ ...filters, location: [queue?.location.uuid] });
   const pageSize = 10;
   const { currentPage, goTo, results } = usePagination(queueEntries, pageSize);
   const { pageSizes } = usePaginationInfo(pageSize, queueEntries.length, currentPage, results.length);

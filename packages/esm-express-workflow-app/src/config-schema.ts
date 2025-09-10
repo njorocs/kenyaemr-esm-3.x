@@ -25,6 +25,23 @@ export const configSchema = {
       dashboardId: 'bd7102f9-9291-4a11-9b98-8a17d9142cac',
     },
   },
+  queueServiceConceptUuids: {
+    _type: Type.Object,
+    _description: 'Concept UUIDs for queue service',
+    _default: {
+      triageService: '167411AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+      consultationService: '167410AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+    },
+  },
+  queuStatusConceptUuids: {
+    _type: Type.Object,
+    _description: 'Concept UUIDs for queue status',
+    _default: {
+      waitingStatus: '167407AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+      inServiceStatus: '167408AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+      finishedStatus: '167409AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
+    },
+  },
 };
 
 export type ExpressWorkflowConfig = {
@@ -32,5 +49,14 @@ export type ExpressWorkflowConfig = {
   supersetDashboardConfig: {
     host: string;
     dashboardId: string;
+  };
+  queueServiceConceptUuids: {
+    triageService: string;
+    consultationService: string;
+  };
+  queuStatusConceptUuids: {
+    waitingStatus: string;
+    inServiceStatus: string;
+    finishedStatus: string;
   };
 };
